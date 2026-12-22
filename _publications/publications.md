@@ -11,10 +11,10 @@ share: false
 
 <div style="font-size: 16px;" markdown="1"> 
 
-+ [Federated Bilevel Performative Prediction](https://arxiv.org/abs/2606.19734), <br>
++ [Federated Bilevel Performative Prediction](https://proceedings.mlr.press/v306/qian26b.html), <br>
   Liangxin Qian, **Chang Liu**, Xuanyu Cao, Jun Zhao, Kwok-Yan Lam. <br>
    In _International Conference on Machine Learning (**ICML**), 2026._
-+ [Joint Optimization of Secure and Energy Efficient Retrieval Augmented Generation for Mobile Edge Computing](https://chang-ntu.github.io/publications/), <br>
++ [Joint Optimization of Secure and Energy Efficient Retrieval Augmented Generation for Mobile Edge Computing](https://ieeexplore.ieee.org/document/11571647), <br>
   **Chang Liu**, Liangxin Qian, Jadhav Chaitanya Dhananjay, Jun Zhao. <br>
    In _**IEEE INFOCOM** - IEEE Conference on Computer Communications, 2026._
 + [Novel Transform Based Optimization for Resource Allocation and Task Offloading in Communication Networks](https://doi.org/10.1109/TCOMM.2026.3684911), <br>
