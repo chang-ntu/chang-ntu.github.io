@@ -11,7 +11,7 @@ share: false
 
 <div style="font-size: 16px;" markdown="1"> 
 
-For a complete list of publications, please visit my [Google Scholar]({{ site.author.googlescholar }}) profile.
+A full list of publications is available on [Google Scholar]({{ site.author.googlescholar }}).
 
 + [Federated Bilevel Performative Prediction](https://proceedings.mlr.press/v306/qian26b.html), <br>
   Liangxin Qian, **Chang Liu**, Xuanyu Cao, Jun Zhao, Kwok-Yan Lam. <br>
